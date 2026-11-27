@@ -1,0 +1,19 @@
+# creator-commerce-job-logs
+
+> Validate creator delivery jobs, ship structured logs, and search them with one credential.
+
+## What this repository proves
+
+User outcome: A compact typed job boundary that validates delivery state and makes the resulting audit searchable.
+Use case: creator-job-observability
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `logs.ingest`
+
+Infrai capabilities used: logs.ingest, logs.search, account.whoami
+Runnable entry points: `src/main.ts`
+Verification sources: `src/creator_job.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
